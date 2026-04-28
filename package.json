@@ -11,7 +11,7 @@
         "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
-  "homepage": "https://yourusername.github.io/tradeify",
+  "homepage": "https://nixtrades.github.io/tradeify",
   "dependencies": {
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
